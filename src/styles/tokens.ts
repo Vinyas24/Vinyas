@@ -53,6 +53,6 @@ export const contact = {
   timeZone: "Asia/Kolkata",
   github: "https://github.com/Vinyas24",
   linkedin: "https://linkedin.com/in/vnyas",
-  leetcode: "https://leetcode.com/u/Vinyas8/",
-  resume: "/vinyas-resume.pdf",
+  leetcode: "https://leetcode.com/u/vnyas/",
+  resume: "/Vinyas.pdf",
 } as const;

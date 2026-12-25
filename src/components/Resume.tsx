@@ -32,7 +32,7 @@ export function Resume() {
             <a
               className="btn btn--cobalt"
               href={contact.resume}
-              download="Vinyas-Resume-2026.pdf"
+              download="Vinyas-Resume.pdf"
               data-cursor="Download"
             >
               Download PDF <span className="btn__arrow" aria-hidden="true">↓</span>
